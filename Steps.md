@@ -10,4 +10,4 @@ Step 6. Edit this in the script (Okta device trust.sh) to this:
 <pre><code><string>’"$NAME"'</string></code></pre>
 Step 7. Upload this script to Jamf Pro and deploy.\
 Step 8. Users will have to double click the mobileconfig file this creates on their desktop to install this.\
-Step 9. Done\
+Step 9. Done
