@@ -1,8 +1,8 @@
 Welcome to the OIE-Device-Trust wiki!
 
-Step 1. Create your SCEP profile in Jamf Pro.
-n/n/Step 2. Make sure to set the Level to User Level
-Step 3. Click the download button in Jamf to download this profile.
+Step 1. Create your SCEP profile in Jamf Pro.\
+Step 2. Make sure to set the Level to User Level\
+Step 3. Click the download button in Jamf to download this profile.\
 Step 4. Open this profile with BBEdit and copy the contents.
 Step 5. Paste them into this script (Okta device trust.sh) between the DATA=‘ ’
 Step 6. Edit this in the script (Okta device trust.sh) to this:	<string>CN</string>
